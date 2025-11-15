@@ -1,0 +1,28 @@
+$corPrincipal:#f5f6fa;
+$corSecundaria:#182C61;
+$corDoMenu:#fff;
+$corDoBotao:#44bd32;
+$corDoHover:#4cd137;
+
+
+
+body {
+    background-color: $corPrincipal;
+}
+
+header {
+    background-color:$corSecundaria;
+}
+
+.menu li a {
+    color: $corDoMenu;
+}
+
+.product-button {
+    background-color: $corDoBotao;
+    color: $corDoMenu;
+
+    &:hover {
+        background-color: $corDoHover;
+    }
+}
